@@ -1,0 +1,132 @@
+{
+  "name": "@motively/core",
+  "version": "0.1.0",
+  "description": "Framework-agnostic observable state utilities for common UI operations",
+  "keywords": [
+    "framework-agnostic",
+    "list",
+    "observable",
+    "selection",
+    "state",
+    "utility"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/motively/motively.git",
+    "directory": "packages/core"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./store": {
+      "import": {
+        "types": "./dist/store.d.mts",
+        "default": "./dist/store.mjs"
+      },
+      "require": {
+        "types": "./dist/store.d.cts",
+        "default": "./dist/store.cjs"
+      }
+    },
+    "./key": {
+      "import": {
+        "types": "./dist/key.d.mts",
+        "default": "./dist/key.mjs"
+      },
+      "require": {
+        "types": "./dist/key.d.cts",
+        "default": "./dist/key.cjs"
+      }
+    },
+    "./list": {
+      "import": {
+        "types": "./dist/list.d.mts",
+        "default": "./dist/list.mjs"
+      },
+      "require": {
+        "types": "./dist/list.d.cts",
+        "default": "./dist/list.cjs"
+      }
+    },
+    "./mutation": {
+      "import": {
+        "types": "./dist/mutation.d.mts",
+        "default": "./dist/mutation.mjs"
+      },
+      "require": {
+        "types": "./dist/mutation.d.cts",
+        "default": "./dist/mutation.cjs"
+      }
+    },
+    "./query": {
+      "import": {
+        "types": "./dist/query.d.mts",
+        "default": "./dist/query.mjs"
+      },
+      "require": {
+        "types": "./dist/query.d.cts",
+        "default": "./dist/query.cjs"
+      }
+    },
+    "./reorder": {
+      "import": {
+        "types": "./dist/reorder.d.mts",
+        "default": "./dist/reorder.mjs"
+      },
+      "require": {
+        "types": "./dist/reorder.d.cts",
+        "default": "./dist/reorder.cjs"
+      }
+    },
+    "./selection": {
+      "import": {
+        "types": "./dist/selection.d.mts",
+        "default": "./dist/selection.mjs"
+      },
+      "require": {
+        "types": "./dist/selection.d.cts",
+        "default": "./dist/selection.cjs"
+      }
+    },
+    "./collection": {
+      "import": {
+        "types": "./dist/collection.d.mts",
+        "default": "./dist/collection.mjs"
+      },
+      "require": {
+        "types": "./dist/collection.d.cts",
+        "default": "./dist/collection.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "tsdown": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}
