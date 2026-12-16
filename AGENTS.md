@@ -1,0 +1,1 @@
+- Be extremely precise. Sacrifice grammar for the sake of concision.

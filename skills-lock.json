@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "conventional-branch": {
+      "commit": "5dfb408e4e475545532674a2551f7e11d0a0e6d8",
+      "computedHash": "f1c7af19cbc4c7eda6606a54f9a67708dc6e8f699cd408cd88b5f4de406c4ad7",
+      "skillPath": "skills/conventional-branch/SKILL.md",
+      "source": "conventional-branch/conventional-branch",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
