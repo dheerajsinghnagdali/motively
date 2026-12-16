@@ -30,7 +30,7 @@ pnpm --filter @motively/core test
 
 ## Commits
 
-Conventional Commits enforced by commitlint + husky.
+Conventional Commits encouraged (husky runs lint-staged on pre-commit).
 Examples: `feat(core): add move op`, `fix(react): stabilize selector`, `chore: update tooling`.
 
 ## PRs

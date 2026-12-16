@@ -122,7 +122,7 @@ unsub();
 pnpm bootstrap # install + full check
 ```
 
-Uses pnpm workspaces (`packages/*`), tsdown, oxlint, oxfmt, Vitest, knip, husky, commitlint, lint-staged.
+Uses pnpm workspaces (`packages/*`), tsdown, oxlint, oxfmt, Vitest, knip, husky, lint-staged.
 
 ## Contributing
 
