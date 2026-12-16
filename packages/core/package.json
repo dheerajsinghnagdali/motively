@@ -1,6 +1,6 @@
 {
   "name": "@motively/core",
-  "version": "0.1.0",
+  "version": "1.0.0-beta.0",
   "description": "Framework-agnostic observable state utilities for common UI operations",
   "keywords": [
     "framework-agnostic",
