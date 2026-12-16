@@ -1,0 +1,11 @@
+{
+  "mode": "pre",
+  "tag": "beta",
+  "initialVersions": {
+    "@motively/angular": "0.1.0",
+    "@motively/core": "0.1.0",
+    "@motively/react": "0.1.0",
+    "@motively/svelte": "0.1.0"
+  },
+  "changesets": []
+}
